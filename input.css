@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== TUS ESTILOS PERSONALIZADOS ===== */
+
+/* Fondo del body */
+@layer base {
+  body {
+    @apply bg-[#10172a];
+  }
+
+  h3 {
+    @apply text-base font-medium tracking-tight text-slate-900 dark:text-white;
+  }
+}
+
+/* Componentes */
+@layer components {
+  .card {
+    @apply m-10 rounded-b-lg bg-white px-6 py-8 shadow-xl ring-1 ring-slate-900/5 dark:bg-black;
+  }
+
+  p {
+    @apply mt-2 text-sm text-slate-500 dark:text-blue-100;
+  }
+
+  button {
+    @apply px-4 py-2 text-sm font-medium mt-8 text-blue-900 bg-blue-100 rounded-md;
+  }
+}
+
+/* Utilidades */
+@layer utilities {
+  .flex-center {
+    @apply flex justify-center items-center;
+  }
+}
